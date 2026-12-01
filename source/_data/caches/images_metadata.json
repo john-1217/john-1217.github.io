@@ -20,6 +20,25 @@
         ]
       }
     },
+    "https://john-1217.github.io/assets/wiki-checkin-cover.jpg": {
+      "updatedAt": "2026-12-01T08:41:25.684Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 2240,
+        "height": 1680
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          205.0954,
+          14.9396,
+          93.6158,
+          1
+        ]
+      }
+    },
     "https://john-1217.github.io/assets/wiki-tcg-cover.jpg": {
       "updatedAt": "2026-11-25T04:20:08.090Z",
       "dimensions": {

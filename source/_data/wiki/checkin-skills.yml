@@ -1,0 +1,16 @@
+# Wiki 项目：Check-in Skills 签到 Agent 技能
+name: Check-in Skills
+headline: 签到 Agent 技能
+tagline: 用一句话让 Agent 帮你签到
+description: "把每日签到封装成 Agent 技能：自然语言触发，读取本机登录态调用官方签到接口，限流自动重试、幂等安全、凭据全部留在本机。"
+cover: /assets/wiki-checkin-cover.jpg
+tags:
+  - Agent Skills
+  - 自动化
+source:
+  repository: john-1217/check_in_skills
+route:
+  path: wiki/checkin-skills/
+navigation:
+  tree:
+    '': [index]
